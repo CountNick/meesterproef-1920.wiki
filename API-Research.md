@@ -2,7 +2,11 @@
 
 After speaking to Jo and Marcel for the first time i decided to do some research as to which Api's would be interesting to sue for our Ringo Prototype. I divided this into two main chunks:
 
-* ## Searching for music 
+* [Searching for music]()
+* [Music metadata]()
+* [Lyrics]()
+
+## Searching for music
 
 The searching for music part has a couple of important things to keep note of. The Api must have an endpoint which allows for some kind of exploration. Only searching for artists and specific songs won't get you far. These are the Api's i found:
 
@@ -26,5 +30,6 @@ The searching for music part has a couple of important things to keep note of. T
 
 * Deezer makes it possible to search for music artists, songs, and genre
 
+## Music metadata
 
-
+## Lyrics
