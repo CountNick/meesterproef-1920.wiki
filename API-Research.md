@@ -2,9 +2,9 @@
 
 After speaking to Jo and Marcel for the first time i decided to do some research as to which Api's would be interesting to sue for our Ringo Prototype. I divided this into two main chunks:
 
-* [Searching for music]()
-* [Music metadata]()
-* [Lyrics]()
+* [Searching for music](https://github.com/CountNick/meesterproef-1920/wiki/API-Research#searching-for-music)
+* [Music metadata](https://github.com/CountNick/meesterproef-1920/wiki/API-Research#Music-metadata)
+* [Lyrics](https://github.com/CountNick/meesterproef-1920/wiki/API-Research#Lyrics)
 
 ## Searching for music
 
