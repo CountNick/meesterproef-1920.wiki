@@ -5,3 +5,15 @@
 * 1.1 - [Debrief]()
 * 1.2 - [Api research]()
 * 1.3 - [Ideation]()
+
+# Week 2
+
+* 1.1 - [Debrief]()
+* 1.2 - [Api research]()
+* 1.3 - [Ideation]()
+
+# Week 3
+
+* 1.1 - [Debrief]()
+* 1.2 - [Api research]()
+* 1.3 - [Ideation]()
