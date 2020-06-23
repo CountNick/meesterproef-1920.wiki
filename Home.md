@@ -9,7 +9,7 @@
 # Week 2
 
 * 2.1 - [Ideation]()
-* 1.2 - [Api research]()
+* 2.2 - [Code review with Janno]()
 * 1.3 - [Ideation]()
 
 # Week 3
