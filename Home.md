@@ -10,7 +10,7 @@
 
 * 2.1 - [Ideation]()
 * 2.2 - [Code review with Janno]()
-* 1.3 - [Ideation]()
+* 2.3 - [Milestone 2]()
 
 # Week 3
 
