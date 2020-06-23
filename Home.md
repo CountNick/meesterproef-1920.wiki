@@ -14,6 +14,7 @@
 
 # Week 3
 
-* 3.1 - [Debrief]()
-* 3.2 - [Api research]()
-* 3.3 - [Ideation]()
+* 3.1 - [Ideation]()
+
+# Week 4
+
