@@ -4,6 +4,27 @@ NA wat onderzoek te doen ontdekte ik dat er zoiets is als de [mutation observer]
 
 hoe het werkt:
 
+Je maakt een nieuwe observer een: 
+
+```js
+const observer = new MutationObserver(function(mutations) {
+...
+})
+```
+
+Binnen de observer kan je kijken wat voor mutattions er zijn:
+
+```js
+const observer = new MutationObserver(function(mutations) {
+mutations.forEach(function(mutation) {
+   if(mutation){
+     console.log(mutation)
+   }
+})
+...
+})
+```
+
 hoe ik dit heb gebruikt
 ```js
         const observer = new MutationObserver(function(mutations) {
