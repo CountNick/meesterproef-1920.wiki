@@ -25,6 +25,11 @@ mutations.forEach(function(mutation) {
 })
 ```
 
+Ook kan je aangeven welk element je wilt observeren:
+```js
+observer.observe(targetNode, observerOptions);
+```
+
 hoe ik dit heb gebruikt
 ```js
         const observer = new MutationObserver(function(mutations) {
@@ -46,4 +51,26 @@ hoe ik dit heb gebruikt
         
         const results = document.querySelectorAll('.search-results')
 ```
+
+```js
+        observer.observe(results[0], {
+            childList: true,
+            attributes: true,
+            characterData: true,
+        
+        })
+```
+
+Wat deze code doet, is dat er elke keer als er een mutation is in lijst met resultaten er een nieuwe eventListener word aangemaakt voor elk item in deze lijst. Als hierop geklikt word vuurt de volgende functie af:
+
+```js
+        function start(){
+            trackProgression.stepDown(trackProgression.value)
+            return play({
+                playerInstance: player,
+                spotify_uri: this.id,
+            })
+        }
+```
+hiermee word de spotify uri gepost naar de player zodat het juiste nummer word afgespeeld.
 
