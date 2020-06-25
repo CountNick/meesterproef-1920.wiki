@@ -5,7 +5,7 @@
 * ### [1.1 - Debrief](https://github.com/CountNick/meesterproef-1920/wiki/1.1-Debrief)
 * ### [1.2 - Api research](https://github.com/CountNick/meesterproef-1920/wiki/1.2-API-Research)
 * ### [1.3 - Ideation](https://github.com/CountNick/meesterproef-1920/wiki/1.3-Ideation-and-research)
-* ### [1.4 - Milestone 1](https://github.com/CountNick/meesterproef-1920/wiki/1.4---Milestone-1)
+* ### [1.5 - Milestone 1](https://github.com/CountNick/meesterproef-1920/wiki/1.5---Milestone-1)
 
 ## Week 2
 
