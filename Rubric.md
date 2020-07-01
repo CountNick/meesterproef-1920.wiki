@@ -49,7 +49,11 @@
 ## Web Design
 
 * Student laat zien hoe de Exclusive Design Principles zijn toegepast in het ontwerp.
+   * De web applicatie laat nog niet echt zien wat de meerwaarde voor de doelgroep is. Er is een boel informatie die uiteindelijk wel te vinden zou moeten zijn nog niet geïntegreerd. Ik zou zeggen dat wij dit dan ook niet hebben kunnen toepassen in onze case
 
 * Er is een user scenario geschreven dat aansluit bij de identiteit van de test persoon.
+   * Wij hebben geen user scenario geschreven omdat wij dit vergeten zijn. Wel hebben wij een aantal keren getest met klasgenoten, en familie. Wij hebben helaas maar 1 test kunnen doen met iemand uit onze doelgroep. Wij hebben uiteindelijk geen tijd meer gehad om alle verbeteringen uit de test te verwerken. Wel hebben wij ons best gedaan om uiteindelijk goed contact te houden met de opdrachtgever, en hun te vragen wat zij van het ontwerp vonden. Hier hebben wij snel op in proberen te spelen door hun feedback te verwerken.
 
 ## Real Time Web
+
+Dit vak is helaas niet aan bode gekomen. Waar wij dit uiteindelijk nog wel voor zouden kunnen gebruiken is het versturen van chat berichten van music supervisors naar grote muziekoffices zoals Universal. Wij hebben ons project alleen afgebakend op het zoeken naar, en het vinden van informatie over nummers. Vandaar dat er verder nog geen zelfgeschreven realtime element in de applicatie zit.
