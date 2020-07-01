@@ -6,9 +6,7 @@ Through the whole minor the emphasis wasn't really on working as a team. This ch
 
 ## Working with a client
 
-What i learned from working for a client is that they only see what's outputted on their screen and will mostly judge based on that. I learned that one of the most important things to start working on is the aesthetics of what you are making. Be sure that everything looks professionally by lining things out in proportion, give texts enough space etc. The biggest thing I learned here is that you can make your client say "wow" by taking care of these things as soon as possible, which will also result in a more enthusiastic client in the longer run. I think we were too focused on making some of the functionalities in this project.
-
-
+What i learned from working for a client is that they only see what's outputted on their screen and will mostly judge based on that. I learned that one of the most important things to start working on is the aesthetics of what you are making. Be sure that everything looks professionally by lining things out in proportion, give texts enough space etc. The biggest thing I learned here is that you can make your client say "wow" by taking care of these things as soon as possible, which will also result in a more enthusiastic client in the longer run. 
 
 ## Taking pride in your final product
 
