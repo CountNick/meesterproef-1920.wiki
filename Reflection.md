@@ -1,3 +1,5 @@
+## Introduction
+
 I chose this minor because there were still a lot of things i was insecure about and a lot of things I still wanted to learn when it came to developing web applications. I had a really good time developing things i wasn't capable of before especially at a fast pace, and learned a lot from it. There were a lot of times things didn't work out the way out thought they would which caused problems that needed a quick fix. I learned that I'm quite capable of fixing these issues.
 
 ## Setting up guidelines when working in a team
