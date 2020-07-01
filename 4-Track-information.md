@@ -1,7 +1,6 @@
-Om een informatie pagina te maken heb ik het volgende gedaan
+To display the track information i did the following:
 
-
-een leeg component gemaakt die standaard op display none staat:
+I made an empty template which has a styling of display none:
 ```ejs
 
     <% if (typeof(trackData) !== 'undefined') { %>
@@ -54,7 +53,7 @@ een leeg component gemaakt die standaard op display none staat:
 
 ```
 
-op het moment dat er geklikt word op de informatie knop word dit als javascript aanstaat opgevangen door een stukje client side code:
+Once the information button gets clicked this gets caught up by a piece of javascript code that sends a AJAX request to the server:
 
 ```js
 const observer = new MutationObserver(function(mutations) {
@@ -130,6 +129,5 @@ observer.observe(projectPage, {
 
 Waarna de partial naar de client word gestuurd
 
-het track information scherm word dan op display block gezt
+The partial is then sent to the client and the information screen gets set to display block. The component emptied and gets filled with the component that the client just got back from the server.
 
-het component word vervangen met de informatie die net is toegestuurd vanuit de server
