@@ -39,5 +39,5 @@
 
 ## Reflection
 
-[6.1 - Personal reflection](https://github.com/CountNick/meesterproef-1920/wiki/6.1-Personal-reflection)
-[6.2 - Rubric reflection](https://github.com/CountNick/meesterproef-1920/wiki/6.2-Rubric-reflection)
+* ### [6.1 - Personal reflection](https://github.com/CountNick/meesterproef-1920/wiki/6.1-Personal-reflection)
+* ### [6.2 - Rubric reflection](https://github.com/CountNick/meesterproef-1920/wiki/6.2-Rubric-reflection)
