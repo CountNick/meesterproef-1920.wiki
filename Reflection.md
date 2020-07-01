@@ -6,7 +6,11 @@ Through the whole minor the emphasis wasn't really on working as a team. This ch
 
 ## Working with a client
 
-What i learned from working for a client is that they only see what's outputted on their screen and will mostly judge based on that. I learned that one of the most important things to start working on is the aesthetics of what you are making. Be sure that everything looks professionally by lining things out in proportion, give texts enough space etc. The biggest thing I learned here is that you can make your client say "wow" by taking care of these things as soon as possible, which will also result in a more enthusiastic client in the longer run. 
+What i learned from working for a client is that they only see what's outputted on their screen and will mostly judge based on that. I learned that one of the most important things to start working on is the aesthetics of what you are making. Be sure that everything looks professionally by lining things out in proportion, give texts enough space etc. The biggest thing I learned here is that you can make your client say "wow" by taking care of these things as soon as possible, which will also result in a more enthusiastic client in the longer run. I learned it's of great importance to take people by the hand and really try to explain why some options may be better for them in the longrun as they don't really have any knowledge about the web. You tend to forget that sometimes. 
+
+## Testing early and often
+
+I also again learned the importance of testing early and often with your target audience. There were a lot of times where our client thought they knew how things were supposed to look and feel because they were the target audience. I actually realised that this is not the case. Because what they think is best might not be the best solution in the minds of other music supervisors. We did do a test with one other music supervisor but this was almost at the very end of the project. Our testperson had a lot of interesting things to say about the application, and we didn't have time to fix all those things anymore which is a shame.
 
 ## Taking pride in your final product
 
