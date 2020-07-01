@@ -36,8 +36,20 @@
 
 ## Browser Technologies
 
+* Toegankelijkheid: De user experience is goed
+  * Er is geen rekening gehouden met mensen die kleurenblind zijn. De website kan met tab bediend worden maar is hier niet voor geoptimaliseerd en werkt dan ook niet goed.
+
+* Student laat zien hoe Progressive Enhancement toe te passen in Web Development
+  * Er is nog heel veel ruimte voor progressive enhancements. Zoals eerder al aangegeven is er gewoon niet genoeg tijd geweest om elke pagina te voorzien van een serverside rendered versie, wat ik wel jammer vind. De core functionaliteiten werken hierdoor ook niet zonder javascript, wat ik wel een beetje zie als een gemiste kans. 
+
+* Student laat zien hoe Feature Detection kan worden toegepast in Web Development
+  * Hier is uiteindelijk geen aandacht meer naar uitgegaan, dit vooral omdat de opdrachtgever aangaf dat de gebruiker vooral op populaire browsers de applicatie zou bezoeken. Dit is wel jammer want de applicatie werkt hierdoor alleen maar goed op chrome. Ook werken sommige gebruikte input types helemaal niet op andere browsers waardoor het lijkt of de applicatie niet echt werkt. Helaas weer een gemiste kans.
 
 
 ## Web Design
+
+* Student laat zien hoe de Exclusive Design Principles zijn toegepast in het ontwerp.
+
+* Er is een user scenario geschreven dat aansluit bij de identiteit van de test persoon.
 
 ## Real Time Web
