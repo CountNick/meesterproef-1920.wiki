@@ -32,9 +32,11 @@
    * Er is een service worker aanwezig in onze applicatie. Deze cashed alle css en client side javascript bestanden die nodig zijn om de applicatie te laten werken. Wij hadden graag meer cashing toegepast zoals het cashen van partials om te kijken of deze geupdate moesten worden door bijvoorbeeld updated data. Hier zijn wij helaas gewoon niet meer aan toegekomen omdat wij de service worker last minute hebben toegevoegd. Deze keuze is uiteindelijk last minute gemaakt omdat ik het idee had dat het toch wel heel waardevol zou zijn voor de opdrachtgever om een PWA te hebben.
 
 * Je begrijpt hoe de critical render path werkt, en hoe je deze kan optimaliseren
-  * Er zijn enkel simpele optimalisaties toegevoegd aan de applicatie namelijk het minifyen van client side javascript en css bestanden en gzip compression op de server. Wij hebben pons hier verder niet op gefocust omdat 
+  * Er zijn enkel simpele optimalisaties toegevoegd aan de applicatie namelijk het minifyen van client side javascript en css bestanden en gzip compression op de server. Wij hebben pons hier verder niet op gefocust omdat de applicatie meer een proof of concept is waarmee de opdrachtgever kan laten zien hoe de applicatie eruit zal komen te zien en hoe deze ongeveer werkt. Er zullen geen daadwerkelijke klanten op deze versie komen kijken.
 
 ## Browser Technologies
+
+
 
 ## Web Design
 
