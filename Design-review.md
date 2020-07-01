@@ -1,1 +1,0 @@
-I talked about the layout of the design with Vasilis. He told me that it might be best to have every item related to the search, grouped together instead of the filters on the left side and the results on the right side
