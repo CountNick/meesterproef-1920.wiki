@@ -1,4 +1,4 @@
-# Product biography Ringo.Pro
+Product biography Ringo.Pro
 
 ## Week 1
 
